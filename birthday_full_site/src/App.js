@@ -1,0 +1,1 @@
+// App placeholder - main file is BirthdayHero.jsx
